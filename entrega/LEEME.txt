@@ -1,0 +1,1 @@
+Coloca aquí app-release.apk y captura-apk.png (captura del APK firmado y del .jks).
