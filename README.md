@@ -85,7 +85,7 @@ Pasos:
 3. Verificar la firma: `apksigner verify --verbose --print-certs app-release.apk` (debe decir v1/v2 verificados).
 4. Copiar el APK a la carpeta `entrega/` del repositorio y agregar aquí la captura:
 
-`![APK firmado](entrega/captura-apk.png)`
+![App MPAZ Notifica instalada](entrega/captura-app.jpg)
 
 ---
 
